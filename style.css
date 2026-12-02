@@ -1,0 +1,192 @@
+/* RESET */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #1e1e1e;
+  color: white;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3 {
+  letter-spacing: 1px;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 220px;
+  height: 100vh;
+  background: black;
+  position: fixed;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  margin-bottom: 20px;
+}
+
+.sidebar a {
+  display: block;
+  color: white;
+  padding: 10px;
+  text-decoration: none;
+  border-radius: 5px;
+  margin-bottom: 5px;
+}
+
+.sidebar a:hover {
+  background: #444;
+  transition: 0.3s;
+}
+
+.sidebar a.active {
+  background: #1f5ed6;
+}
+
+/* MAIN CONTENT */
+.main {
+  margin-left: 240px;
+  padding: 40px;
+}
+
+/* HERO SECTION (INDEX PAGE) */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+/* TEXT SIDE */
+.text {
+  flex: 1;
+}
+
+/* IMAGE RIGHT SIDE */
+.image {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.image img {
+  width: 320px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* ABOUT PAGE LAYOUT */
+.about-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+.about-text {
+  flex: 1;
+}
+
+.about-image {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.about-image img {
+  width: 300px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* BUTTON */
+.btn {
+  background: #1f5ed6;
+  padding: 10px 15px;
+  border-radius: 6px;
+  display: inline-block;
+  color: white;
+  text-decoration: none;
+  margin-top: 10px;
+}
+
+.btn:hover {
+  background: #1746a2;
+}
+
+/* SOCIAL LINKS */
+.socials a {
+  margin-right: 10px;
+  color: #1f5ed6;
+}
+
+/* CARDS */
+.card {
+  background: #2a2a2a;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* LIST SPACING */
+.card ul {
+  padding-left: 20px;
+}
+
+.card li {
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+/* FADE ANIMATION */
+.fade {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeIn 1s ease forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* MOBILE RESPONSIVE */
+@media(max-width: 768px) {
+
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+    text-align: center;
+  }
+
+  .main {
+    margin-left: 0;
+  }
+
+  .hero,
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .image,
+  .about-image {
+    justify-content: center;
+  }
+
+  .image img,
+  .about-image img {
+    width: 200px;
+  }
+}
